@@ -5,8 +5,8 @@ DS3 has tweets about alchol consumption classifyed by Amazon Mechanical Turk. Be
 ### Tweet Collection
 We have collected tweets that contain terms representative of alcohol-related events (Saint Patrick's Day, Mardi Gras, Oktoberfest), tweets containing alcohol-bound hashtags (#drunk, #imdrunk, #drank), and tweets posted around New Year's Eve (31/12 to 01/01) between 2017 and 2018. [Download](https://gist.github.com/MarcosGrzeca/e69cc31539114600b73eb8e12ec791c0) the list of hashtags, terms, and filters used.
 
-### Filters
-We filtered out tweets containing mentions to alcohol use, based on some keywords [filters](https://gist.github.com/MarcosGrzeca/08d92ab02986d22a96721a1b77ae5739).
+### Keywords filters
+We filtered out tweets containing mentions to alcohol use, based on some [keywords filters](https://gist.github.com/MarcosGrzeca/08d92ab02986d22a96721a1b77ae5739).
 
 ###
 [Key words]
