@@ -9,9 +9,7 @@ We have collected tweets that contain terms representative of alcohol-related ev
 We filtered out tweets containing mentions to alcohol use, based on some [keywords filters](https://gist.github.com/MarcosGrzeca/08d92ab02986d22a96721a1b77ae5739).
 
 ### Label
-
-We manually annotated these tweets using AMT, using the same question used to label \textit{DS1-Q2} \citep{hossain2016precise}, i.e., `Tweet is about the tweeter drinking alcohol?'. The possible answers were `Yes', `No', and `Not sure'. We target this task to three master annotators. According to Amazon, master annotators usually have a 90\% or more accuracy rate. Finally, we classified the tweets according to the majority of answers, i.e. if at least two annotators answered `yes', the tweet was classified as drunk texting. To measure the agreement between annotators, we used the Fleiss' Kappa algorithm. The Fleiss' Kappa rate was 0.292, indicating fair agreement.
-
+We manually annotated these tweets using AMT, using the question Tweet is about _the tweeter drinking alcohol?_. We target this task to three master annotators and we classified the tweets according to the majority of answers.
 
 ### Final dataset
 
