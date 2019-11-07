@@ -8,7 +8,7 @@ We have collected tweets that contain terms representative of alcohol-related ev
 ### Keywords filters
 We filtered out tweets containing mentions to alcohol use, based on some [keywords filters](https://gist.github.com/MarcosGrzeca/08d92ab02986d22a96721a1b77ae5739).
 
-###
+### Label
 [Key words]
 
 ###
