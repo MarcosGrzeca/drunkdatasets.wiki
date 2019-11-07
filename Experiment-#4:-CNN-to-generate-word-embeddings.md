@@ -6,7 +6,7 @@ This page presents, in detail, the results of _Experiment #4: CNN to generate wo
 ![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.PNG)
 
 ### 2 - Variations classified by SVM
-![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.PNG)
+![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingssvm.PNG)
 
 ### 3 - Variations classified by XGBoost
 ![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.PNG)
