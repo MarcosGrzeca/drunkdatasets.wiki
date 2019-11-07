@@ -9,4 +9,4 @@ This page presents, in detail, the results of _Experiment #4: CNN to generate wo
 ![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingssvm.png)
 
 ### 3 - Embeddings variations classified by XGBoost
-![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.PNG)
+![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsxgboost.png)
