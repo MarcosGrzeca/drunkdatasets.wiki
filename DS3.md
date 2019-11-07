@@ -13,4 +13,4 @@ We manually annotated these tweets using AMT, using the question Tweet is about 
 
 ### Final dataset
 
-[Download] the final annotated dataset (https://gist.githubusercontent.com/MarcosGrzeca/40bb6b38dc88b6ad76ad01e29af79b38/raw/6851e7de981120a6b74104daa20092340f668711/ds3-tweets-labeled)
+[Download](https://gist.githubusercontent.com/MarcosGrzeca/40bb6b38dc88b6ad76ad01e29af79b38/raw/6851e7de981120a6b74104daa20092340f668711/ds3-tweets-labeled) the final annotated dataset 
