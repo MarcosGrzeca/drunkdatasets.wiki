@@ -3,7 +3,7 @@ This page presents, in detail, the results of _Experiment #4: CNN to generate wo
 
 
 ### 1 - Embeddings variations classified by DNN
-![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.png)
+![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingsdnn.PNG)
 
 ### 2 - Embeddings variations classified by SVM
 ![](https://raw.githubusercontent.com/MarcosGrzeca/drunkdatasets/master/images/wordembeddingssvm.png)
