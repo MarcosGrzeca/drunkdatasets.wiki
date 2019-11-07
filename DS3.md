@@ -1,5 +1,7 @@
 # Overview
 
+DS3 has tweets about alchol consumption classifyed by Amazon Mechanical Turk. Below, we describe the procedures to build this dataset.
+
 ###
 [Filters](https://gist.githubusercontent.com/MarcosGrzeca/40bb6b38dc88b6ad76ad01e29af79b38/raw/6851e7de981120a6b74104daa20092340f668711/ds2_sobertweets)
 
