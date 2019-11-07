@@ -1,5 +1,5 @@
 # Overview
-This dataset is based on the method proposed in “Hey everyone, I’m drunk.” An evaluation of drinking-related Twitter chatter, written by Cavazos-Rehget et al. (2015).
+This dataset is based on the method proposed in _“Hey everyone, I’m drunk.” An evaluation of drinking-related Twitter chatter_, written by Cavazos-Rehget et al. (2015).
 
 ### Drunk Tweets
 
